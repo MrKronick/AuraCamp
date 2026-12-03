@@ -1,0 +1,152 @@
+# =====================================================================
+# AuraCamp Main Configuration File
+# Все значения проверяются при загрузке: некорректные заменяются допустимыми, в консоль идёт предупреждение.
+# =====================================================================
+
+# Language of the plugin messages: 'en_US' or 'ru_RU'
+# (your own file can be placed in plugins/AuraCamp/locales/xx_YY.yml)
+language: "en_US"
+
+# Print the startup banner in the console
+startup-banner: true
+
+# Where warnings and alerts are shown: CHAT, ACTIONBAR or BOTH.
+# The healing notice is always shown in the action bar only (to avoid chat spam).
+message-output: "BOTH"
+
+# =====================================================================
+# Limits (protection against spam and lag)
+# =====================================================================
+limits:
+  # Max aura campfires per player. Counted among currently loaded chunks.
+  # Players with auracamp.admin ignore limits.
+  max-camps-per-player: 5
+  # Max aura campfires in one chunk (exact limit).
+  max-camps-per-chunk: 2
+
+# =====================================================================
+# PvP & Combat Settings
+# =====================================================================
+pvp:
+  # Duration in seconds that a player remains "in combat" (PvP only, arrows included). 0 = disabled.
+  combat-tag-seconds: 15
+  # Disable campfire healing and effects while in combat
+  disable-healing-in-combat: true
+  # Block waypoint compass teleportation while in combat
+  disable-teleport-in-combat: true
+  # Allow enemy players to damage campfire shields (with a shovel or a water bucket)
+  allow-extinguish-enemy-camp: true
+
+# =====================================================================
+# Camp shield
+# =====================================================================
+shield:
+  # Seconds to regenerate 1 shield HP (only while the shield is enabled and the fire is lit). 0 = no regeneration.
+  regen-seconds: 60
+  # Minimum delay between two hits on the shield by the same player (milliseconds)
+  hit-cooldown-ms: 500
+
+# =====================================================================
+# Team
+# =====================================================================
+team:
+  # Seconds an invitation stays valid
+  invite-expire-seconds: 60
+  # Can ordinary team members upgrade the camp, use the shop and toggle the shield?
+  # false = only the owner (and admins)
+  members-can-manage: false
+
+# =====================================================================
+# Waypoint compass
+# =====================================================================
+compass:
+  # Cooldown between teleports (seconds)
+  cooldown-seconds: 30
+
+# =====================================================================
+# Menu
+# =====================================================================
+gui:
+  # Max distance (blocks) between the player and the campfire while the menu is open
+  max-distance: 10
+
+# =====================================================================
+# Campfire Base Levels (1 - 3)
+# Reaching Level 3 removes base potion effects and unlocks the Shop!
+# upgrade-cost is the price of reaching THIS level.
+# shield-hp is the max HP of the shield on this level.
+# =====================================================================
+levels:
+  1:
+    radius: 6.0
+    heal-amount: 1.0
+    heal-interval-seconds: 4
+    max-members: 3
+    shield-hp: 0
+    effect: "REGENERATION"
+    effect-amplifier: 0
+
+  2:
+    radius: 12.0
+    heal-amount: 1.5
+    heal-interval-seconds: 3
+    max-members: 5
+    shield-hp: 3
+    effect: "REGENERATION"
+    effect-amplifier: 1
+    upgrade-cost:
+      material: COPPER_INGOT
+      amount: 16
+
+  3:
+    radius: 18.0
+    heal-amount: 2.0
+    heal-interval-seconds: 2
+    max-members: 8
+    shield-hp: 5
+    effect: ""
+    upgrade-cost:
+      material: AMETHYST_SHARD
+      amount: 16
+
+# =====================================================================
+# Level 3 Campfire Shop Settings
+# =====================================================================
+shop:
+  currency: DIAMOND
+
+  effects:
+    regeneration:
+      cost: 5
+      amplifier: 0
+    fire-resistance:
+      cost: 8
+      amplifier: 0
+
+  protections:
+    # Hostile mobs stop targeting team members inside the aura
+    mob-protection:
+      cost: 25
+    # Team members inside the aura take no damage from mobs and players.
+    # Immunity is suspended while the player is in combat with other players.
+    full-protection:
+      cost: 64
+
+  radius-upgrades:
+    tier-1:
+      cost: 16
+      radius: 24.0
+    tier-2:
+      cost: 32
+      radius: 42.0
+    tier-3:
+      cost: 64
+      radius: 100.0
+
+  member-upgrades:
+    tier-1:
+      cost: 50
+      max-members: 12
+    tier-2:
+      cost: 100
+      max-members: 16

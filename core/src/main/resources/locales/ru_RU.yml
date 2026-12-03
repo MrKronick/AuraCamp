@@ -1,0 +1,93 @@
+gui:
+  title-vanilla: "<gradient:gold:yellow>Лагерь Аура (Ур. %level%)</gradient>"
+  title-shop: "<gradient:dark_purple:light_purple>Магазин Лагеря</gradient>"
+
+  upgrade-name: "<gradient:green:#50C878>Улучшить лагерь (Ур. %level%)</gradient>"
+  upgrade-lore:
+    - "<gray>Цена: <yellow>%amount% %item%</yellow>"
+    - ""
+    - "<yellow>▶ Нажмите, чтобы улучшить!</yellow>"
+
+  shop-button-name: "<gradient:aqua:blue>Открыть Магазин Лагеря</gradient>"
+  shop-button-lore:
+    - "<gray>Покупайте постоянные эффекты, "
+    - "<gray>защиту и улучшения."
+    - ""
+    - "<yellow>▶ Нажмите для открытия</yellow>"
+
+  shield-on-name: "<gradient:gold:red>Щит лагеря: <green>АКТИВЕН</green></gradient>"
+  shield-off-name: "<gradient:gold:red>Щит лагеря: <red>ВЫКЛЮЧЕН</red></gradient>"
+  shield-lore:
+    - "<gray>Прочность: <yellow>%hp%/%max%</yellow>"
+    - "<gray>Медленно восстанавливается, пока включён."
+    - ""
+    - "<yellow>▶ Нажмите, чтобы переключить</yellow>"
+
+  compass-name: "<gradient:light_purple:#FF69B4>Привязать компас</gradient>"
+  compass-lore:
+    - "<gray>Возьмите компас в основную руку"
+    - "<gray>и нажмите сюда, чтобы привязать его к лагерю."
+
+  back-button: "<red>◄ Назад в меню</red>"
+
+shop-items:
+  regen-name: "<gradient:red:#FF7F7F>Аура регенерации</gradient>"
+  fireres-name: "<gradient:gold:yellow>Огнестойкость</gradient>"
+  mobprot-name: "<gradient:dark_gray:gray>Защита от монстров</gradient>"
+  fullprot-name: "<gradient:light_purple:#FF69B4>Полный иммунитет</gradient>"
+  radius-name: "<gradient:aqua:blue>Увеличение радиуса (%radius% блоков)</gradient>"
+  members-name: "<gradient:green:#50C878>Лимит участников (%max% игроков)</gradient>"
+
+  status-locked: "<red>✖ Закрыто: <gold>%cost% %currency%</gold></red>"
+  status-unlocked-active: "<green>✔ Куплено: <aqua>АКТИВНО</aqua> (Нажмите для вкл/выкл)</green>"
+  status-unlocked-inactive: "<yellow>✔ Куплено: <gray>НЕАКТИВНО</gray> (Нажмите для вкл/выкл)</yellow>"
+  status-maxed: "<gold>★ МАКСИМУМ</gold>"
+
+team:
+  usage: "<red>Использование: /cp team (list|add|remove|leave) [игрок]</red>"
+  not-standing-near: "<red>Вы должны стоять рядом с костром лагеря!</red>"
+  no-access: "<red>Вы не участник этого лагеря.</red>"
+  not-owner: "<red>Вы не являетесь владельцем этого костра!</red>"
+  list-header: "<gold>=== Участники команды лагеря ==="
+  list-entry: "<yellow>- <white>%player%</white></yellow>"
+  player-not-found: "<red>Игрок не найден или не в сети!</red>"
+  already-in-team: "<red>Этот игрок уже состоит в команде лагеря!</red>"
+  limit-reached: "<red>Достигнут лимит участников! Максимум: <yellow>%max%</yellow></red>"
+  not-in-team: "<red>Этого игрока нет в команде лагеря!</red>"
+  removed: "<yellow>Игрок <white>%player%</white> был удалён из лагеря.</yellow>"
+  left: "<yellow>Вы покинули команду лагеря.</yellow>"
+  owner-cannot-leave: "<red>Владелец не может покинуть свой лагерь.</red>"
+  cannot-remove-owner: "<red>Владельца нельзя удалить из лагеря.</red>"
+  invite-sent: "<green>Приглашение отправлено игроку <white>%player%</white>!</green>"
+  invite-received: "<yellow>Игрок <white>%owner%</white> приглашает вас в свой лагерь! Введите <green>/cp accept</green> или <red>/cp deny</red></yellow>"
+  invite-accepted: "<green>Вы приняли приглашение и присоединились к лагерю!</green>"
+  invite-denied: "<red>Вы отклонили приглашение в лагерь.</red>"
+  invite-pending: "<red>У этого игрока уже есть активное приглашение. Попробуйте позже.</red>"
+  no-invite: "<red>У вас нет активных приглашений в лагерь!</red>"
+  camp-expired: "<red>Этот лагерь больше не существует или не загружен.</red>"
+  player-joined: "<green>Игрок <white>%player%</white> принял ваше приглашение и вошёл в команду!</green>"
+
+players-only: "<red>Эту команду могут использовать только игроки.</red>"
+not-enough-items: "<red>Недостаточно предметов! Нужно: <yellow>%amount% %item%</yellow>.</red>"
+shop-purchased: "<green>Вы успешно приобрели <yellow>%item%</yellow>!</green>"
+camp-max-unlocked: "<gold>Ваш лагерь достиг максимального уровня! Магазин открыт.</gold>"
+camp-upgraded: "<green>Лагерь успешно улучшен до уровня <yellow>%level%</yellow>!</green>"
+camp-limit-chunk: "<red>Этот костёр поставлен как обычный: достигнут лимит лагерей в чанке (максимум %max%).</red>"
+camp-limit-player: "<red>Этот костёр поставлен как обычный: вы достигли лимита лагерей (максимум %max%).</red>"
+shield-toggled-on: "<green>Щит лагеря включён.</green>"
+shield-toggled-off: "<yellow>Щит лагеря выключен.</yellow>"
+shield-hit: "<gold>Щит лагеря: осталось <yellow>%hp% HP</yellow></gold>"
+enemy-extinguished: "<red>Враг пробил щит вашего лагеря!</red>"
+compass-bound: "<green>Компас успешно привязан к этому лагерю!</green>"
+compass-need-compass: "<red>Сначала возьмите компас в основную руку!</red>"
+compass-invalid: "<red>Этот компас больше не ведёт к лагерю, в котором вы состоите.</red>"
+teleport-blocked-combat: "<red>⚠ Нельзя телепортироваться в бою!</red>"
+teleport-cooldown: "<yellow>Перезарядка компаса: %seconds с</yellow>"
+teleport-unsafe: "<red>Место у костра заблокировано. Телепорт отменён.</red>"
+gui-too-far: "<red>Вы слишком далеко от костра.</red>"
+
+reload-success: "<green>Конфигурация и файлы локализации AuraCamp успешно перезагружены!</green>"
+no-permission: "<red>У вас нет прав на выполнение этой команды.</red>"
+
+actionbar-combat: "<red>⚠ Нельзя использовать лечение лагеря в бою!</red>"
+actionbar-healing: "<green>❤ Регенерация у костра...</green>"

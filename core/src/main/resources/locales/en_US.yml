@@ -1,0 +1,93 @@
+gui:
+  title-vanilla: "<gradient:gold:yellow>AuraCamp (Lvl %level%)</gradient>"
+  title-shop: "<gradient:dark_purple:light_purple>Campfire Shop</gradient>"
+
+  upgrade-name: "<gradient:green:#50C878>Upgrade Campfire (Lvl %level%)</gradient>"
+  upgrade-lore:
+    - "<gray>Cost: <yellow>%amount% %item%</yellow>"
+    - ""
+    - "<yellow>▶ Click to upgrade your camp!</yellow>"
+
+  shop-button-name: "<gradient:aqua:blue>Open Camp Shop</gradient>"
+  shop-button-lore:
+    - "<gray>Buy permanent effects, "
+    - "<gray>protections and upgrades."
+    - ""
+    - "<yellow>▶ Click to open shop</yellow>"
+
+  shield-on-name: "<gradient:gold:red>Camp Shield: <green>ACTIVE</green></gradient>"
+  shield-off-name: "<gradient:gold:red>Camp Shield: <red>DISABLED</red></gradient>"
+  shield-lore:
+    - "<gray>HP: <yellow>%hp%/%max%</yellow>"
+    - "<gray>Recovers slowly while enabled."
+    - ""
+    - "<yellow>▶ Click to toggle shield</yellow>"
+
+  compass-name: "<gradient:light_purple:#FF69B4>Bind Compass Waypoint</gradient>"
+  compass-lore:
+    - "<gray>Hold a compass in your main hand"
+    - "<gray>and click here to link it to this camp."
+
+  back-button: "<red>◄ Back to Main Menu</red>"
+
+shop-items:
+  regen-name: "<gradient:red:#FF7F7F>Regeneration Aura</gradient>"
+  fireres-name: "<gradient:gold:yellow>Fire Resistance Aura</gradient>"
+  mobprot-name: "<gradient:dark_gray:gray>Anti-Mob Aggro</gradient>"
+  fullprot-name: "<gradient:light_purple:#FF69B4>Full Protection</gradient>"
+  radius-name: "<gradient:aqua:blue>Radius Upgrade (%radius% blocks)</gradient>"
+  members-name: "<gradient:green:#50C878>Max Members (%max% players)</gradient>"
+
+  status-locked: "<red>✖ Locked: <gold>%cost% %currency%</gold></red>"
+  status-unlocked-active: "<green>✔ Unlocked: <aqua>ACTIVE</aqua> (Click to toggle)</green>"
+  status-unlocked-inactive: "<yellow>✔ Unlocked: <gray>INACTIVE</gray> (Click to toggle)</yellow>"
+  status-maxed: "<gold>★ MAXED OUT</gold>"
+
+team:
+  usage: "<red>Usage: /cp team (list|add|remove|leave) [player]</red>"
+  not-standing-near: "<red>You must stand near a campfire to manage the team!</red>"
+  no-access: "<red>You are not a member of this camp.</red>"
+  not-owner: "<red>You are not the owner of this campfire!</red>"
+  list-header: "<gold>=== Camp Team Members ==="
+  list-entry: "<yellow>- <white>%player%</white></yellow>"
+  player-not-found: "<red>Player not found or offline!</red>"
+  already-in-team: "<red>This player is already a member of the camp!</red>"
+  limit-reached: "<red>Team limit reached! Max members: <yellow>%max%</yellow></red>"
+  not-in-team: "<red>This player is not in the camp team!</red>"
+  removed: "<yellow>Player <white>%player%</white> was removed from the camp.</yellow>"
+  left: "<yellow>You left the camp team.</yellow>"
+  owner-cannot-leave: "<red>The owner cannot leave their own camp.</red>"
+  cannot-remove-owner: "<red>The owner cannot be removed from the camp.</red>"
+  invite-sent: "<green>Invitation sent to player <white>%player%</white>!</green>"
+  invite-received: "<yellow>Player <white>%owner%</white> invited you to their camp! Type <green>/cp accept</green> or <red>/cp deny</red></yellow>"
+  invite-accepted: "<green>You accepted the invitation and joined the camp!</green>"
+  invite-denied: "<red>You denied the camp invitation.</red>"
+  invite-pending: "<red>This player already has a pending invitation. Try again later.</red>"
+  no-invite: "<red>You don't have any pending camp invitations!</red>"
+  camp-expired: "<red>This camp no longer exists or is not loaded.</red>"
+  player-joined: "<green>Player <white>%player%</white> accepted your invitation and joined the team!</green>"
+
+players-only: "<red>This command can only be used by players.</red>"
+not-enough-items: "<red>Not enough items! Need <yellow>%amount% %item%</yellow>.</red>"
+shop-purchased: "<green>Successfully purchased <yellow>%item%</yellow>!</green>"
+camp-max-unlocked: "<gold>Your campfire reached the maximum level! The shop is unlocked.</gold>"
+camp-upgraded: "<green>Campfire successfully upgraded to level <yellow>%level%</yellow>!</green>"
+camp-limit-chunk: "<red>This campfire was placed as a normal one: the chunk limit is reached (max %max%).</red>"
+camp-limit-player: "<red>This campfire was placed as a normal one: you reached your camp limit (max %max%).</red>"
+shield-toggled-on: "<green>Camp shield is now enabled.</green>"
+shield-toggled-off: "<yellow>Camp shield is now disabled.</yellow>"
+shield-hit: "<gold>Camp shield: <yellow>%hp% HP</yellow> left</gold>"
+enemy-extinguished: "<red>An enemy broke through your camp shield!</red>"
+compass-bound: "<green>Compass successfully bound to this campfire!</green>"
+compass-need-compass: "<red>Hold a compass in your main hand first!</red>"
+compass-invalid: "<red>This compass no longer leads to a camp you belong to.</red>"
+teleport-blocked-combat: "<red>⚠ Cannot teleport while in combat!</red>"
+teleport-cooldown: "<yellow>Compass cooldown: %seconds%s</yellow>"
+teleport-unsafe: "<red>The place near the campfire is blocked. Teleport cancelled.</red>"
+gui-too-far: "<red>You are too far from the campfire.</red>"
+
+reload-success: "<green>AuraCamp configuration and locales reloaded successfully!</green>"
+no-permission: "<red>You do not have permission to execute this command.</red>"
+
+actionbar-combat: "<red>⚠ Cannot use camp healing while in combat!</red>"
+actionbar-healing: "<green>❤ Regenerating at campfire...</green>"

@@ -1,0 +1,20 @@
+name: AuraCamp
+version: '${version}'
+main: com.mrkronick.auracamp.AuraCamp
+api-version: '1.21'
+folia-supported: true
+description: Tiered campfires with auras, teams, shield and a shop.
+author: MrKronick
+website: https://github.com/MrKronick/AuraCamp
+commands:
+  cp:
+    description: Main AuraCamp command
+    usage: /cp <team|accept|deny|reload>
+    aliases: [auracamp, camp]
+permissions:
+  auracamp.admin:
+    description: Reload the plugin and manage any camp
+    default: op
+  auracamp.create:
+    description: Create aura campfires by placing campfires
+    default: true
