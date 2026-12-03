@@ -120,20 +120,6 @@ The project builds against the Spigot API and the Paper API 1.21. The behaviour 
 4. **`config.yml`** keeps working: keys that are missing use their defaults. To get the new commented file, rename the old one and let the plugin generate a new config. Removed keys (`use-resource-pack`, `levels.3.allow-compass-bind`) are ignored.
 5. **Language files**: delete `plugins/AuraCamp/locales/` so the updated texts are generated. Missing keys in your own files fall back to the bundled English text.
 
-## Building
-
-```
-gradle build
-```
-
-The plugin is `build/libs/AuraCamp-<version>.jar` in the **root** `AuraCamp/` folder. The jars inside `core/`, `platform-spigot/` and `platform-paper/` are only parts of the plugin, do not upload them. A JDK 21 or newer and a recent Gradle are required. Layout:
-
-```
-core/             plugin logic (Spigot API 1.21 only)
-platform-spigot/  adapter for Spigot-like servers
-platform-paper/   adapter for Paper-like servers and Folia
-```
-
 ## Known limitations
 
 - The per-player camp limit counts camps in loaded chunks only. The per-chunk limit is exact.
@@ -252,14 +238,6 @@ Made by **MrKronick**.
 3. **Компасы**, привязанные в старых сборках, перестают работать. Привяжите их заново в меню лагеря.
 4. **`config.yml`** продолжает работать: недостающие ключи берут значения по умолчанию. Чтобы получить новый файл с комментариями, переименуйте старый и дайте плагину создать новый конфиг. Удалённые ключи (`use-resource-pack`, `levels.3.allow-compass-bind`) игнорируются.
 5. **Языковые файлы:** удалите папку `plugins/AuraCamp/locales/`, чтобы создались обновлённые тексты. Недостающие ключи в ваших файлах берутся из встроенного английского текста.
-
-## Сборка
-
-```
-gradle build
-```
-
-Плагин лежит в `build/libs/AuraCamp-<версия>.jar` в **корневой** папке `AuraCamp/`. Jar-файлы внутри `core/`, `platform-spigot/` и `platform-paper/` это только части плагина, их загружать не нужно. Нужны JDK 21 или новее и свежий Gradle.
 
 ## Поддержка
 
