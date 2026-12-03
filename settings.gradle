@@ -1,0 +1,3 @@
+rootProject.name = 'AuraCamp'
+
+include 'core', 'platform-spigot', 'platform-paper'

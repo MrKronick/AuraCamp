@@ -1,0 +1,38 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.mrkronick'
+version = '0.1.0-BETA'
+
+subprojects {
+    apply plugin: 'java'
+
+    group = rootProject.group
+    version = rootProject.version
+
+    repositories {
+        mavenCentral()
+        maven { url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
+        maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+        mavenLocal()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+}
+
+evaluationDependsOnChildren()
+
+def modules = [project(':core'), project(':platform-spigot'), project(':platform-paper')]
+
+jar {
+    archiveFileName = "AuraCamp-${project.version}.jar"
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    modules.each { m ->
+        dependsOn m.tasks.named('classes')
+        from m.sourceSets.main.output
+    }
+}
